@@ -1,0 +1,12 @@
+---
+layout: post
+title:  "Kratom-Related Product Sales in Convenience Stores"
+date:   2026-12-16 12:00:00 +00:00
+image: /images/kratom.svg
+categories: research
+author: "Amy Mann"
+authors: "<strong>Amy Mann</strong>, Holly Elser, Anna Lembke, Keith Humphreys, Mathew Kiang"
+venue: "JAMA"
+paper: https://doi.org/10.1001/jama.2026.24542
+---
+We examined sales records from about 36,000 convenience stores and found that the share of stores selling kratom-related products in a given month rose from 3% in 2016 to 30% in 2025. A more potent derivative, 7-OH, appeared on the market in late 2023 and made up almost a third of units sold in 2025.
